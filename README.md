@@ -4,6 +4,8 @@ This repository is the official implementation of **[View Space: Learning Repres
 
 The paper studies **fully inductive node representation learning (FI-NRL)**: a shared graph encoder should map arbitrary unseen graphs to useful node representations even when the number of nodes, graph structure, feature dimensionality, and feature semantics differ from the pretraining graph. RGVT is pretrained on OGBN-Arxiv and then applied to transfer benchmarks with the encoder frozen. Only a lightweight dataset-specific predictor is trained during adaptation.
 
+**Licensing** · [Code (Apache-2.0)](LICENSE) · [Pretrained checkpoints (CC BY-NC-SA 4.0, noncommercial)](checkpoints/README.md)
+
 ## Method Overview
 
 <table>
@@ -106,6 +108,14 @@ If you use this code, please cite:
       url={https://openreview.net/forum?id=9klc62KROH}
 }
 ```
+
+## License
+
+The project's source code, scripts and environment configuration are available under [Apache-2.0](LICENSE), including for commercial use.
+
+The [supplied pretrained checkpoints](checkpoints/README.md) are licensed separately under [CC BY-NC-SA 4.0](LICENSE-MATERIALS). Commercial use of these weights requires separate permission. The checkpoint terms cover the supplied weights even when loaded by another project.
+
+Original documentation and figures retain their existing [CC BY-NC-SA 4.0](LICENSE-MATERIALS) terms except where separately licensed. Papers, third-party materials, datasets and dependencies remain subject to their respective terms.
 
 ## Contact
 
